@@ -11,7 +11,7 @@ def inline(s):
     s = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s)
     return re.sub(r'\*(.+?)\*', r'<em>\1</em>', s)
 # Exact paragraph anchors: markers are navigation, never editorial headings.
-anchors = ['What if death is not', 'Our bodies perform', 'And this brings us back', '**This leads to my central proposal', 'Suddenly, the question']
+anchors = ['What if death is not', 'Our bodies perform', 'This brings us back to death.', 'Biological activity leaves consequential physical changes', 'We imagine ourselves as discrete individuals']
 starts = [next(i for i,b in enumerate(blocks) if b.startswith(a)) for a in anchors]
 labels = ['The Body','Awareness and Exchange','The Transition','The Continuity','What Remains']
 ids = ['body','awareness','transition','continuity','galaxy']

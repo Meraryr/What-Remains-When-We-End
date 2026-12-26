@@ -26,5 +26,5 @@ for ref in r.refs:
     if ref.startswith('#'): assert ref[1:] in r.ids, ref
     elif not ref.startswith('https://'): assert (ROOT/ref).is_file(),ref
 assert 'prefers-reduced-motion:reduce' in (ROOT/'styles.css').read_text()
-assert r.paras[-1].endswith('once the organization that made us individuals has ended.')
+assert r.paras[-1].endswith('once the organization that made us individuals has ended?')
 print(f'PASS: {len(expected)} exact paragraphs in order; five ordered stages; all local paths and anchors; reduced-motion rule; exact ending.')
